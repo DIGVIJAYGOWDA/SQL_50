@@ -21,4 +21,16 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/DIGVIJAYGOWDA/SQL_50/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Hash Table
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/DIGVIJAYGOWDA/SQL_50/tree/master/0013-roman-to-integer) |
+## Math
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/DIGVIJAYGOWDA/SQL_50/tree/master/0013-roman-to-integer) |
+## String
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/DIGVIJAYGOWDA/SQL_50/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
